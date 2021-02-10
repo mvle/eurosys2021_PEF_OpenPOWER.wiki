@@ -14,7 +14,6 @@ These steps are captured in section 6 through 10 in the above mentioned wiki.
 
 3. Run the experiments described in the paper.
 [Link](https://github.com/mvle/eurosys2021_PEF_OpenPOWER)
-Use provided (S)VM images.
 
 We will provide 2 machines for experimentation.
 One machine will not have PEF-enabled firmware (vanilla POWER9).
