@@ -14,7 +14,7 @@ These steps are captured in section 6 through 10 in the above mentioned wiki.
 [Link](https://github.com/mvle/eurosys2021_PEF_OpenPOWER/blob/master/experiments.md)
 Use provided (S)VM images.
 
-    NOTE: The steps described in Task 2 is for creating a Fedora 33 SVM image. We use Fedora 32 in our experiments. Hence, please use the provided Fedora32 SVM image for running the experiments. It also includes the necesary directory structure for the experiments and binary files for SPEC CPU2017.
+    NOTE: The steps described in Task 2 is for creating a Fedora 33 SVM image. We use Fedora 32 in our experiments. Hence, please use the provided Fedora32 SVM image for running the experiments. It also includes the necessary binaries and directory structure for the experiments.
 
 We will provide 2 machines for experimentation.
 One machine will not have PEF-enabled firmware (vanilla POWER9).
