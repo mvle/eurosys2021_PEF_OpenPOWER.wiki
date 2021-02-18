@@ -21,6 +21,6 @@ The second machine will have PEF-enabled firmware.
 
 Depending on the level of familiarity with system software, Tasks 1 and 2 can be time consuming. Hence, we provide 3 options:
 
-1. For the full experience: Task 1+2+3. Use the vanilla POWER9 machine for this purpose. Feel free to skip the process of building the firmware, and use the ready made firmware made available at /root/witherspoon.uv.pnor.squashfs.tar on etna.
-2. Tasks 2+3. Use the PEF-enabled machine. You can skip creating your own Fedora image and use the provided image on the PEF enabled machine as the starting point for converting to SVM.
+1. For the full experience: Task 1+2+3. Use the vanilla POWER9 machine for this purpose. Feel free to skip the process of building the firmware, and use the ready made firmware made available at /root/witherspoon.uv.pnor.squashfs.tar on the PEF-enabled machine.
+2. Tasks 2+3. Use the PEF-enabled machine. You can skip creating your own Fedora image and use the provided image on the PEF-enabled machine as the starting point for converting to SVM.
 3. Only Task 3. Use the PEF-enabled machine. Use the provided (S)VM images.
