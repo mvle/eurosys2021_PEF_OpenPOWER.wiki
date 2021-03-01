@@ -5,7 +5,7 @@ The 3 tasks are outlined below.
 Includes installing and configuring firmware and operating system.
 These steps are captured in section 1 through section 5 in the following wiki of the ultravisor project.
 [Instructions](
-https://github.com/open-power/ultravisor/wiki/How-to-build-and-run-Secure-VM-using-Ultravisor-on-a-OpenPOWER-machine)
+https://github.com/open-power/ultravisor/wiki/How-to-build-and-run-Secure-VM-using-Ultravisor-on-a-OpenPOWER-machine-for-Eurosys)
 
 2. Create a SVM.
 These steps are captured in section 6 through 10 in the above mentioned wiki.
